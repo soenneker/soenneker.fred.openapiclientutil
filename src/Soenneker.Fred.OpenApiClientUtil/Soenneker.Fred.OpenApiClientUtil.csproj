@@ -49,7 +49,7 @@
         <PackageReference Include="Soenneker.Fred.HttpClients" Version="11.0.1" Condition="!Exists('../../../soenneker.fred.httpclients/src/Soenneker.Fred.HttpClients/Soenneker.Fred.HttpClients.csproj')" />
         <ProjectReference Include="../../../soenneker.fred.openapiclient/src/Soenneker.Fred.OpenApiClient/Soenneker.Fred.OpenApiClient.csproj" Condition="Exists('../../../soenneker.fred.openapiclient/src/Soenneker.Fred.OpenApiClient/Soenneker.Fred.OpenApiClient.csproj')" />
         <PackageReference Include="Soenneker.Fred.OpenApiClient" Version="11.0.1" Condition="!Exists('../../../soenneker.fred.openapiclient/src/Soenneker.Fred.OpenApiClient/Soenneker.Fred.OpenApiClient.csproj')" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.933" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.934" />
     </ItemGroup>
 </Project>
 
